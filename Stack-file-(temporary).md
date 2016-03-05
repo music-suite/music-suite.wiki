@@ -1,20 +1,15 @@
 ```yaml
 flags: {}
 packages:
-# - abcnotation/
 - lilypond/
+- musicxml2/
 - music-articulation/
 - music-dynamics/
-- music-dynamics-literal/
 - music-parts/
 - music-pitch/
-- music-pitch-literal/
 - music-score/
-- music-preludes/
 - music-sibelius/
 - music-suite/
-# - music-util-0.17/
-- musicxml2/
 extra-deps:
 - prettify-1.0
 - average-0.6.1
@@ -30,5 +25,6 @@ extra-deps:
 - ty-0.1.6
 - vector-space-points-0.2.1.1
 resolver: nightly-2016-01-24
-
+ghc-options:
+  music-preludes: -fno-warn-typed-holes
 ```
