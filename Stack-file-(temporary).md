@@ -1,4 +1,3 @@
-```yaml
 flags: {}
 packages:
 # - abcnotation/
@@ -29,5 +28,4 @@ extra-deps:
 - extended-reals-0.2.1.0
 - ty-0.1.6
 - vector-space-points-0.2.1.1
-resolver: nightly-2016-03-04
-```
+resolver: nightly-2016-01-24
