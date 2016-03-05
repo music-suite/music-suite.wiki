@@ -1,3 +1,4 @@
+```yaml
 flags: {}
 packages:
 # - abcnotation/
@@ -29,3 +30,5 @@ extra-deps:
 - ty-0.1.6
 - vector-space-points-0.2.1.1
 resolver: nightly-2016-01-24
+
+```
